@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>simple time </title>
+    <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+    <div class="containerAll">
+        <h1>Escritura simple <br> Implementación riesgosa</h1>
+        <p>
+            <span class="var">let date</span> = <span class="txt">"29/2/2024"</span><span class="prop">.split</span>("/"); <br>
+            <span class="var">newDate</span> =
+            <span class="txt">`<span class="key">${<span class="prop">date[0]</span>}</span>/
+            <span class="key">${<span class="prop">date[1]</span>}</span>/
+            <span class="key">${<span class="prop">date[2]+1</span>}</span>`
+            </span> ; <br>
+        </p>
+
+
+        <h2>Si esta fecha se envía a otro sistema puede enviar fechas inexistentes</h2>
+        <ul>
+            <li>''/''/''  => campos vacíos  </li>
+            <li>xyz / F / L65  => Falta de validación de estructura</li>
+            <li>-5/-0/10 => No Corrobora que no existan fechas negativos o ceros</li>
+            <li>48/5/2026 => Mapear la cantidad de días permitidos por cada mes</li>
+        </ul>        
+
+    </div>
+</body>
+</html>
